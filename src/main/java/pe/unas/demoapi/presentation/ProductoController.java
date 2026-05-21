@@ -1,7 +1,7 @@
 package pe.unas.demoapi.presentation;
 
 import org.springframework.web.bind.annotation.*;
-import pe.unas.demoapi.application.ProductoService;
+import pe.unas.demoapi.aplication.ProductoService;
 
 import java.util.List;
 

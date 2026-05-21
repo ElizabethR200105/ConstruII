@@ -1,7 +1,7 @@
 package pe.unas.demoapi;
 
 import org.junit.jupiter.api.Test;
-import pe.unas.demoapi.application.ProductoService;
+import pe.unas.demoapi.aplication.ProductoService;
 
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
